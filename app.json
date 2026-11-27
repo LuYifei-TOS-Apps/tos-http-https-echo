@@ -1,0 +1,33 @@
+{
+  "id": "http-https-echo",
+  "recipe": "http-https-echo-v1",
+  "version": "42.0.0.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-http-https-echo#readme",
+  "official": "https://github.com/mendhak/docker-http-https-echo",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "HTTP-HTTPS Echo",
+      "auth": "Mendhak and contributors",
+      "descript": "Inspect HTTP and HTTPS request details through a local JSON echo service.",
+      "important": "Uses NAS loopback ports 19239 and 19240. The bundled TLS certificate is for local tests.",
+      "release_note": "First TOS release with both protocol listeners and JSON request details."
+    },
+    "zh-cn": {
+      "name": "HTTP-HTTPS Echo",
+      "auth": "Mendhak 与贡献者",
+      "descript": "通过本地 JSON 回显服务检查 HTTP 和 HTTPS 请求详情。",
+      "important": "使用 NAS 本机回环端口 19239 和 19240。内置 TLS 证书用于本地测试。",
+      "release_note": "首次发布 TOS 版本，支持双协议监听与 JSON 请求回显。"
+    },
+    "zh-hk": {
+      "name": "HTTP-HTTPS Echo",
+      "auth": "Mendhak 與貢獻者",
+      "descript": "透過本機 JSON 回傳服務檢查 HTTP 和 HTTPS 請求詳細資訊。",
+      "important": "使用 NAS 本機迴環連接埠 19239 和 19240。內置 TLS 憑證用於本機測試。",
+      "release_note": "首次發佈 TOS 版本，支援兩種協定監聽及 JSON 請求回傳。"
+    }
+  }
+}
